@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b1220"/>
+  <g transform="translate(0,0)">
+    <circle cx="150" cy="120" r="4" fill="#38bdf8"/>
+    <circle cx="300" cy="80" r="3" fill="#67e8f9"/>
+    <circle cx="500" cy="160" r="2" fill="#22d3ee"/>
+    <circle cx="900" cy="100" r="3" fill="#38bdf8"/>
+    <circle cx="1050" cy="200" r="4" fill="#67e8f9"/>
+  </g>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="url(#g)" opacity="0.08"/>
+  <g transform="translate(100,140)">
+    <rect x="0" y="0" width="1000" height="350" rx="16" fill="url(#g)" opacity="0.12"/>
+    <g transform="translate(0,0)" fill="#0ea5e9" opacity="0.18">
+      <rect x="40" y="40" width="280" height="120" rx="12"/>
+      <rect x="360" y="40" width="280" height="120" rx="12"/>
+      <rect x="680" y="40" width="280" height="120" rx="12"/>
+    </g>
+  </g>
+  <g transform="translate(120,228)">
+    <rect x="0" y="-84" width="84" height="84" rx="20" fill="url(#g)"/>
+    <g transform="translate(20,-64)" fill="#ffffff">
+      <path d="M10 34c0-18 14-32 32-32 5.5 0 10 4.5 10 10s-4.5 10-10 10c-6.6 0-12 5.4-12 12s-5.4 12-12 12-8-3.6-8-12z" opacity=".95"/>
+    </g>
+  </g>
+  <text x="220" y="210" fill="#e2e8f0" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto" font-size="64" font-weight="800">Codeforge Enterprise</text>
+  <text x="220" y="260" fill="#94a3b8" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto" font-size="28" font-weight="600">Innovative Solutions</text>
+  <text x="220" y="320" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto" font-size="22">We design, build, and scale world‑class software.</text>
+</svg>
+

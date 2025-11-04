@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codeforg.netlify.app/sitemap.xml
+

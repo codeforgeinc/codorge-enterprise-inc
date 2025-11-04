@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "Build. Launch. Scale.",
+    "subtitle": "We help ambitious companies design, build, and ship world‑class software products."
+  },
+  "cta": {
+    "start": "Start a project",
+    "explore": "Explore services"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What we do: design, build, deploy, and maintain modern software."
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Transparent rates. Fixed‑price projects or monthly retainers. All prices in KES."
+  }
+}
+

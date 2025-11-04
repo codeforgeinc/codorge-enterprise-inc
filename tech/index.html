@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Codeforge Enterprise — Innovative Solutions</title>
+    <meta name="description" content="We build reliable, scalable, and secure technology solutions for modern businesses.">
+    <meta name="theme-color" content="#0ea5e9">
+    <link rel="canonical" href="https://codeforg.netlify.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Codeforge Enterprise — Innovative Solutions">
+    <meta property="og:description" content="We build reliable, scalable, and secure technology solutions for modern businesses.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://codeforg.netlify.app/">
+    <meta property="og:image" content="https://codeforg.netlify.app/assets/og-cover.svg">
+    <meta property="og:site_name" content="Codeforge Enterprise">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Codeforge Enterprise — Innovative Solutions">
+    <meta name="twitter:description" content="We build reliable, scalable, and secure technology solutions for modern businesses.">
+    <meta name="twitter:image" content="https://codeforg.netlify.app/assets/og-cover.svg">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Codeforge Enterprise",
+      "url": "https://codeforg.netlify.app/",
+      "logo": "https://codeforg.netlify.app/assets/logo.svg",
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+254703393804",
+        "contactType": "customer service",
+        "email": "codeforge254@gmail.com"
+      }],
+      "sameAs": []
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Codeforge Enterprise",
+      "url": "https://codeforg.netlify.app/"
+    }
+    </script>
+
+    <!-- Tailwind CSS via CDN (no build step) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#ecfeff',
+                            100: '#cffafe',
+                            200: '#a5f3fc',
+                            300: '#67e8f9',
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                            600: '#0891b2',
+                            700: '#0e7490',
+                            800: '#155e75',
+                            900: '#164e63'
+                        }
+                    }
+                }
+            },
+            darkMode: 'class'
+        }
+    </script>
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100 antialiased">
+    <a href="#home" class="skip-link">Skip to content</a>
+    <div id="ariaLive" class="sr-only" aria-live="polite"></div>
+    <!-- Header / Nav -->
+    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/90 dark:supports-[backdrop-filter]:bg-slate-900/70 dark:bg-slate-900/90 border-b border-slate-200/60 dark:border-slate-700/60">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between">
+                <a href="#home" class="flex items-center gap-2">
+                    <img src="assets/logo.svg" alt="Codeforge Enterprise" class="h-7 w-7">
+                    <span class="font-semibold text-lg tracking-tight">Codeforge Enterprise</span>
+                </a>
+                <nav class="hidden md:flex items-center gap-6" aria-label="Main">
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#work" class="nav-link">Work</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="clients.html" class="nav-link">Clients</a>
+                </nav>
+                <div class="flex items-center gap-2">
+                    <button id="langToggle" class="inline-flex items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition" aria-label="Toggle language">EN/SW</button>
+                    <button id="themeToggle" class="inline-flex items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 px-3 py-2 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition" aria-label="Toggle theme">
+                        <span class="sr-only">Toggle theme</span>
+                        <svg id="iconSun" class="h-5 w-5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364-1.414-1.414M7.05 7.05 5.636 5.636m12.728 0-1.414 1.414M7.05 16.95l-1.414 1.414"/><circle cx="12" cy="12" r="4"/></svg>
+                        <svg id="iconMoon" class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button id="menuToggle" class="md:hidden inline-flex items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 p-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+            <div id="mobileMenu" class="md:hidden hidden pb-4" role="dialog">
+                <nav class="grid gap-2" aria-label="Mobile">
+                    <a href="#services" class="nav-link px-3 py-2 rounded-md">Services</a>
+                    <a href="#pricing" class="nav-link px-3 py-2 rounded-md">Pricing</a>
+                    <a href="#about" class="nav-link px-3 py-2 rounded-md">About</a>
+                    <a href="#work" class="nav-link px-3 py-2 rounded-md">Work</a>
+                    <a href="#contact" class="nav-link px-3 py-2 rounded-md">Contact</a>
+                    <a href="clients.html" class="nav-link px-3 py-2 rounded-md">Clients</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="relative overflow-hidden">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50 to-white dark:from-slate-900 dark:to-slate-900"></div>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-flex items-center gap-2 rounded-full border border-brand-200/50 bg-white/60 dark:bg-slate-800/60 px-3 py-1 text-xs font-medium text-brand-700 dark:text-brand-300 ring-1 ring-brand-200/60 backdrop-blur">
+                        <span class="inline-block h-1.5 w-1.5 rounded-full bg-brand-500"></span>
+                        Trusted Technology Partner
+                    </span>
+                    <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight" data-i18n="hero.title">Build. Launch. Scale.</h1>
+                    <p class="mt-4 text-lg text-slate-600 dark:text-slate-300 max-w-xl">
+                        <span data-i18n="hero.subtitle">We help ambitious companies design, build, and ship world‑class software products.</span>
+                    </p>
+                    <div class="mt-8 flex flex-wrap items-center gap-3">
+                        <a href="#contact" class="btn-primary" data-i18n="cta.start">Start a project</a>
+                        <a href="#services" class="btn-secondary" data-i18n="cta.explore">Explore services</a>
+                    </div>
+                    <div class="mt-10 flex items-center gap-6 text-sm text-slate-500 dark:text-slate-400">
+                        <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span> On-time delivery</div>
+                        <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-sky-500"></span> Cloud-native</div>
+                        <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-amber-500"></span> Security first</div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="relative rounded-2xl border border-slate-200/60 dark:border-slate-700/60 overflow-hidden shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1600&auto=format&fit=crop" alt="Team working on technology" class="w-full h-[380px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="services.title">Services</h2>
+                <p data-i18n="services.subtitle">What we do: design, build, deploy, and maintain modern software.</p>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="card">
+                    <div class="card-icon bg-brand-100 text-brand-700">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+                    </div>
+                    <h3 class="card-title">Web & Mobile Apps</h3>
+                    <p class="card-text">Next.js/React, Flutter, Node – fast, secure, and scalable products.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon bg-emerald-100 text-emerald-700">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.12 6.51H21l-5.44 3.95L16.88 21 12 16.98 7.12 21l1.32-7.54L3 9.51h6.88L12 3z"/></svg>
+                    </div>
+                    <h3 class="card-title">Cloud & DevOps</h3>
+                    <p class="card-text">AWS, Kubernetes, CI/CD, IaC – reliable infrastructure and automation.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon bg-amber-100 text-amber-700">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3 class="card-title">Data & AI</h3>
+                    <p class="card-text">Analytics dashboards, AI copilots, LLM integrations for smarter workflows.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon bg-purple-100 text-purple-700">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16v12H4zM8 10h8"/></svg>
+                    </div>
+                    <h3 class="card-title">UI/UX Design</h3>
+                    <p class="card-text">Research, wireframes, and design systems for usable, accessible products.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon bg-rose-100 text-rose-700">
+                        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5v14"/></svg>
+                    </div>
+                    <h3 class="card-title">Maintenance & Support</h3>
+                    <p class="card-text">Monitoring, updates, and SLAs to keep your systems healthy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section bg-slate-50 dark:bg-slate-800/40">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="pricing.title">Pricing</h2>
+                <p data-i18n="pricing.subtitle">Transparent rates. Fixed‑price projects or monthly retainers. All prices in KES.</p>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="card">
+                    <h3 class="card-title">Starter Website</h3>
+                    <p class="text-3xl font-extrabold mt-2">From KES 60,000</p>
+                    <ul class="mt-4 space-y-2 text-slate-600 dark:text-slate-300">
+                        <li>Up to 5 pages</li>
+                        <li>Mobile‑responsive, SEO ready</li>
+                        <li>Contact form + basic analytics</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary mt-6 inline-flex">Get started</a>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Business App</h3>
+                    <p class="text-3xl font-extrabold mt-2">From KES 250,000</p>
+                    <ul class="mt-4 space-y-2 text-slate-600 dark:text-slate-300">
+                        <li>Custom web or mobile app</li>
+                        <li>API + database integration</li>
+                        <li>Deployment & basic training</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary mt-6 inline-flex">Request quote</a>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Support Retainer</h3>
+                    <p class="text-3xl font-extrabold mt-2">From KES 60,000/mo</p>
+                    <ul class="mt-4 space-y-2 text-slate-600 dark:text-slate-300">
+                        <li>20–40 hours/month</li>
+                        <li>Bug fixes, updates, monitoring</li>
+                        <li>Priority support via email/phone</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary mt-6 inline-flex">Start retainer</a>
+                </div>
+            </div>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-4">Note: Final quotes depend on scope, timeline, and integrations.</p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section bg-slate-50 dark:bg-slate-800/40">
+        <div class="container">
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold tracking-tight">About us</h2>
+                    <p class="mt-4 text-slate-600 dark:text-slate-300">We are a senior team of designers and engineers with a track record of shipping complex products on time. We value craftsmanship, curiosity, and clear communication.</p>
+                    <ul class="mt-6 grid gap-3 text-slate-600 dark:text-slate-300">
+                        <li class="flex items-center gap-2"><span class="h-2 w-2 bg-emerald-500 rounded-full"></span> 10+ years delivering for startups and enterprises</li>
+                        <li class="flex items-center gap-2"><span class="h-2 w-2 bg-sky-500 rounded-full"></span> Global distributed team across 4 timezones</li>
+                        <li class="flex items-center gap-2"><span class="h-2 w-2 bg-amber-500 rounded-full"></span> ISO‑aligned SDLC and secure-by-default practices</li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200/60 dark:border-slate-700/60">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop" alt="Team collaboration" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Selected work</h2>
+                <p>Recent projects that showcase our capabilities.</p>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <a href="#" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1527474305487-b87b222841cc?q=80&w=1200&auto=format&fit=crop" alt="E‑commerce platform" class="work-media">
+                    <div class="work-meta">
+                        <h3>E‑commerce platform</h3>
+                        <p>Next.js, Stripe, Postgres</p>
+                    </div>
+                </a>
+                <a href="#" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="IoT analytics" class="work-media">
+                    <div class="work-meta">
+                        <h3>IoT analytics</h3>
+                        <p>Timeseries, Kafka, Kubernetes</p>
+                    </div>
+                </a>
+                <a href="#" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1551281044-8a5d2b1308af?q=80&w=1200&auto=format&fit=crop" alt="Mobile banking" class="work-media">
+                    <div class="work-meta">
+                        <h3>Mobile banking</h3>
+                        <p>Flutter, Firebase, Cloud Run</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section bg-slate-50 dark:bg-slate-800/40">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Tell us about your goals. We’ll get back within 1 business day.</p>
+                <p class="mt-2 text-slate-600 dark:text-slate-300">Call us: <a href="tel:+254703393804" class="text-sky-600 dark:text-sky-400 font-semibold">+254 703 393 804</a></p>
+                <p class="mt-1 text-slate-600 dark:text-slate-300">Email: <a href="mailto:codeforge254@gmail.com" class="text-sky-600 dark:text-sky-400 font-semibold">codeforge254@gmail.com</a></p>
+            </div>
+            <form action="https://formspree.io/f/mayvlkyk" method="POST" class="grid gap-4 sm:grid-cols-2" aria-label="Contact form">
+                <div class="sm:col-span-1">
+                    <label for="name" class="label">Name</label>
+                    <input id="name" name="name" type="text" class="input" placeholder="Jane Doe" required>
+                </div>
+                <div class="sm:col-span-1">
+                    <label for="email" class="label">Email</label>
+                    <input id="email" name="email" type="email" class="input" placeholder="jane@company.com" required>
+                </div>
+                <div class="sm:col-span-2">
+                    <label for="message" class="label">Message</label>
+                    <textarea id="message" name="message" rows="5" class="input" placeholder="What can we build together?" required></textarea>
+                </div>
+                <div class="sm:col-span-2">
+                    <button type="submit" class="btn-primary w-full sm:w-auto">Send message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200/60 dark:border-slate-700/60">
+        <div class="container py-10">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2">
+                    <img src="assets/logo.svg" alt="Codeforge Enterprise" class="h-5 w-5">
+                    <span class="text-sm text-slate-500 dark:text-slate-400">© <span id="year"></span> Codeforge Enterprise. All rights reserved.</span>
+                </div>
+                <div class="flex items-center gap-4 text-sm">
+                    <a href="privacy.html" class="text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200">Privacy</a>
+                    <a href="terms.html" class="text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Consent banner -->
+    <div id="consentBanner" class="consent hidden">
+        <div class="panel flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p class="text-sm text-slate-600 dark:text-slate-300">We use privacy‑friendly analytics to improve our site. Do you consent?</p>
+            <div class="flex gap-2">
+                <button id="consentDecline" class="btn-secondary">Decline</button>
+                <button id="consentAccept" class="btn-primary">Allow</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/consent.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(()=>{}));
+      }
+    </script>
+</body>
+</html>
+

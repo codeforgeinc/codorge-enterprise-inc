@@ -1,0 +1,74 @@
+/* Custom tokens and component classes layered over Tailwind */
+:root { --ring: 0 0% 0%; }
+html { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+
+.skip-link { position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+.skip-link:focus { position: absolute; left:1rem; top:1rem; width:auto; height:auto; padding:0.5rem 0.75rem; background:#0ea5e9; color:white; border-radius:0.5rem; z-index:1000; }
+
+.container { max-width: 80rem; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+.section { padding-top: 5rem; padding-bottom: 5rem; }
+.section-header { text-align: center; margin-bottom: 2.5rem; }
+.section-header h2 { font-size: 1.875rem; line-height: 2.25rem; font-weight: 800; letter-spacing: -0.01em; }
+.section-header p { margin-top: 0.75rem; color: rgb(100 116 139); }
+
+@media (prefers-color-scheme: dark) {
+  .section-header p { color: rgb(203 213 225); }
+}
+
+.btn-primary { display:inline-flex; align-items:center; justify-content:center; padding:0.625rem 1rem; border-radius:0.5rem; background-color: rgb(14 165 233); color:#fff; font-weight:600; box-shadow:0 1px 2px rgb(0 0 0 / 5%); transition: all .2s ease; }
+.btn-primary:hover { background-color: rgb(2 132 199); transform: translateY(-1px); }
+.btn-secondary { display:inline-flex; align-items:center; justify-content:center; padding:0.625rem 1rem; border-radius:0.5rem; border:1px solid rgb(226 232 240); color: rgb(15 23 42); font-weight:600; transition: all .2s ease; }
+.btn-secondary:hover { background-color: rgb(248 250 252); }
+@media (prefers-color-scheme: dark) {
+  .btn-secondary { border-color: rgb(51 65 85); color: rgb(226 232 240); }
+  .btn-secondary:hover { background-color: rgb(30 41 59); }
+}
+
+.label { display:block; font-size:0.875rem; font-weight:500; color: rgb(71 85 105); margin-bottom:0.375rem; }
+.input { width:100%; appearance:none; border-radius:0.5rem; border:1px solid rgb(226 232 240); background:white; color: rgb(15 23 42); padding:0.625rem 0.75rem; outline: none; }
+.input:focus { box-shadow: 0 0 0 4px rgb(14 165 233 / 20%); border-color: rgb(14 165 233); }
+@media (prefers-color-scheme: dark) {
+  .label { color: rgb(203 213 225); }
+  .input { background: rgb(15 23 42); color: rgb(226 232 240); border-color: rgb(51 65 85); }
+}
+
+.nav-link { color: rgb(71 85 105); font-weight:500; font-size:0.95rem; }
+.nav-link:hover { color: rgb(15 23 42); }
+@media (prefers-color-scheme: dark) {
+  .nav-link { color: rgb(203 213 225); }
+  .nav-link:hover { color: rgb(248 250 252); }
+}
+
+.card { background: white; border:1px solid rgb(226 232 240); border-radius:0.75rem; padding:1.25rem; transition: transform .2s ease, box-shadow .2s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 25px -10px rgb(2 132 199 / 25%); }
+.card-title { font-weight:700; margin-top:0.75rem; margin-bottom:0.25rem; }
+.card-text { color: rgb(71 85 105); }
+.card-icon { display:inline-flex; align-items:center; justify-content:center; height:2rem; width:2rem; border-radius:0.5rem; }
+@media (prefers-color-scheme: dark) {
+  .card { background: rgb(2 6 23); border-color: rgb(51 65 85); }
+  .card-text { color: rgb(203 213 225); }
+}
+
+.work-card { display:block; border:1px solid rgb(226 232 240); border-radius:0.75rem; overflow:hidden; background:white; }
+.work-card:hover .work-media { transform: scale(1.03); }
+.work-media { height: 12rem; width: 100%; object-fit: cover; transition: transform .3s ease; }
+.work-meta { padding:1rem; }
+.work-meta h3 { font-weight:700; }
+.work-meta p { color: rgb(71 85 105); }
+@media (prefers-color-scheme: dark) {
+  .work-card { background: rgb(2 6 23); border-color: rgb(51 65 85); }
+  .work-meta p { color: rgb(203 213 225); }
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary, .btn-secondary, .work-media, .card { transition: none; }
+}
+
+/* Consent banner */
+.consent { position: fixed; inset-inline: 0; bottom: 0; z-index: 60; }
+.consent .panel { margin: 0 auto; max-width: 80rem; background: white; border-top: 1px solid rgb(226 232 240); padding: 0.875rem 1rem; }
+@media (prefers-color-scheme: dark) {
+  .consent .panel { background: rgb(2 6 23); border-color: rgb(51 65 85); }
+}
+
